@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Georgian", ui-sans-serif, system-ui, sans-serif;
+}
+
+@custom-variant light (&:is(.light *));
+
+@layer base {
+  html, body {
+    @apply bg-[#05070A] text-slate-100 light:bg-[#f8fafc] light:text-slate-800;
+  }
+}

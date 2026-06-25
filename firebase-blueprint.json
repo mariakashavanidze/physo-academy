@@ -1,0 +1,40 @@
+{
+  "entities": [
+    {
+      "name": "User",
+      "description": "User profile, physics learning progress, and leaderboard score",
+      "properties": [
+        {
+          "name": "id",
+          "type": "string",
+          "description": "Unique user identifier"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "description": "User display name"
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "description": "User email address"
+        },
+        {
+          "name": "score",
+          "type": "number",
+          "description": "Total physics XP score"
+        },
+        {
+          "name": "avatar",
+          "type": "string",
+          "description": "Avatar image URL"
+        },
+        {
+          "name": "completedTopics",
+          "type": "array",
+          "description": "List of completed physics topic IDs"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Physics Academy",
+  "description": "Modern landing page for an online physics learning platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
